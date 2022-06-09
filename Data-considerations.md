@@ -2,7 +2,7 @@
 
 All data reported on the app is pulled directly from the API with 99%+ accuracy on amazon reported data. Only unavailable industry-standard metrics on API (like conversion rates or costs per acquisition) are calculated in-app.
 
-Data is shown only from the moment the app gains API access, and the time range allowed for import is 60 days. Any prior data should be considered partial.
+Data is shown only from the moment the app gains API access, and the maximum range allowed for import is 60 days prior to the connection. Any data reported before this period should be considered partial.
 
 ## Date ranges 
 
