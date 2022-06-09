@@ -36,3 +36,5 @@ Attribution models cannot be changed in either platform for the time being.
 ASIN metrics can only be attributed to product ads; there is no attribution (or SKU/ASIN ads) for sponsored brands, as this type of campaign is associated with a landing page rather than specific ASINs/SKUs. Therefore, ad data for sponsored brand campaigns will not be present on any of the ASIN or ad tabs, though total sales do account for all campaigns (plus organic data).
 
 It is possible to have higher sales on ads compared to totals on a specific ASIN (ad sales ratio higher than 100%); sales that originated on an ASIN can still be attributed if a different ASIN on the account (NOT COMPETITOR ACCOUNTS) converted instead of the "source ASIN". These stats can be viewed in the "same SKU"/"other SKU" metrics.
+
+Next: [(en) 1.2. Data processing queue](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-1.2.-Data-processing-queue)
