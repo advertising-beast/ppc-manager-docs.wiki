@@ -25,3 +25,5 @@ Several jobs constantly take snapshots/reports from the queue, requesting data f
   * Accounts marked advertising=false are queued weekly, to prioritize active accounts over dormant accounts.
 
 *All times expressed in PST.
+
+← [(en) 1.1. Data considerations](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-1.1.-Data-considerations)
