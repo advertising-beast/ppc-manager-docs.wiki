@@ -10,13 +10,15 @@ Para poder presentar múltiples solicitudes a la vez y poder cumplir con los lí
 * Si el próximo bloque tiene menos "records" sin procesar que los límites (500, 100 o 10 respectivamente) los récords se enviaran en el mismo bloque.
 
 ## Al importar
-Diversos trabajos requieren constantes capturas/reportes, los cuales requieren data de parte de Amazon para seguidamente retirar y reflejar en la app:
-Capturas (Snapshots)
-Las capturas manejan parametros conocidos como “dimensiones”: Campaign name, state, budget, etc.
-Capturas relacionadas con la marca son procesadas en cola para ser importadas a medianoche (cuentas que están ajustadas como advertising= true en la sección “account”)
-Capturas relacionadas con ajustes de portafolios, SP, SB y SD son procesadas en cola a la 1 am, para todas las cuentas activas (advertising = true)
-Las cuentas que tienen la opción “advertising= false” tendrán sus procesos actualizados semanalmente, para priorizar cuentas activas sobre las que estén posiblemente suspendidas.
-Reportes (metricas)
-Se le conoce como Reportes a los campos considerados “metricas” como:  impresiones, clicks, gasto, orders, etc) estos son importados regularmente para asegurar precision.
-Reportes de SP, SB y SD son procesados en cola diariamente a las 7am, 1pm y 7pm. Nosotros solicitamos data para los ultimos 14 dias, asi como para los utlimos 30 y 60 dias. Amazon actualiza la data de las metricas constantemente, asi que nos aseguramos de obtener la data completa de los ultimos 60 dias antes de que deje de estar disponible por Amazon.
-Las cuentas que tienen la opcion “advertising = false” son procesadas en la cola semanalmente, para priorizar cuentas activas (advertising =true)
+
+Diversos trabajos toman capturas/reportes regularmente, solicitando data de Amazon para luego importarla:
+
+* Capturas/snapshots (dimensiones)
+  * Las capturas manejan los parametros conocidos como "dimensiones": _Campaign name_, _state_, _budget_, etc.
+  * Las capturas relacionadas con la marca (_brand_) son agregadas a la cola para ser importadas a medianoche* para las cuentas activas (advertising= true).
+  * Las capturas relacionadas con ajustes de portafolios, SP, SB y SD son agregadas a la cola a la 1 am*, para las cuentas activas (advertising=true).
+  * Las cuentas marcadas como "advertising=false" se agregan a la cola semanalmente, para prioritizar las cuentas activas sobre las inactivas.
+* Reportes (métricas)
+ * Los reportes se refieren a los campos considerados "metricas": _Impressions_, _clicks_, _spend_, etc.), importados regularmente para asegurar la mayor precisión posible.
+ * Los reportes de SP, SB y SD son procesados en cola diariamente a la 1 am*, 7 am*, 1 pm* y 7 pm*. La app solicita data para los últimos 14 días, asi como para el día 30 y 60 más recientes. Amazon actualiza la data de las métricas constantemente, por tanto el día 60 es solicitado para reportar la data más actualizada antes de que deje de estar disponible en Amazon.
+  * Las cuentas marcadas como "advertising=false" son agregadas a la cola semanalmente, para priorizar cuentas activas sobre las inactivas.
