@@ -1,1 +1,1 @@
-Welcome to the ppc-manager-docs wiki!
+Welcome to the amzing ppc manager wiki!
