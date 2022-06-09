@@ -22,3 +22,7 @@ Diversos trabajos toman capturas/reportes regularmente, solicitando data de Amaz
  * Los reportes se refieren a los campos considerados "metricas": _Impressions_, _clicks_, _spend_, etc.), importados regularmente para asegurar la mayor precisión posible.
  * Los reportes de SP, SB y SD son procesados en cola diariamente a la 1 am*, 7 am*, 1 pm* y 7 pm*. La app solicita data para los últimos 14 días, asi como para el día 30 y 60 más recientes. Amazon actualiza la data de las métricas constantemente, por tanto el día 60 es solicitado para reportar la data más actualizada antes de que deje de estar disponible en Amazon.
   * Las cuentas marcadas como "advertising=false" son agregadas a la cola semanalmente, para priorizar cuentas activas sobre las inactivas.
+
+*Tiempos expresados en PST.
+
+←[(es) 1.1. Consideraciones de la data](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(es)-1.1.-Consideraciones-de-la-data)
