@@ -1,13 +1,19 @@
-## Data accuracy 
+## Data accuracy
+
 All data reported on the app is pulled directly from the API with 99%+ accuracy on amazon reported data. Only unavailable industry-standard metrics on API (like conversion rates or costs per acquisition) are calculated in-app.
 
 ## Date ranges 
+
 Real time metrics cannot be reported, therefore “today” does not exist in the app. Date ranges vary as a consequence. 
 For example, “last 7 days” and “last 30 days” are different in the app and amazon native platform. This is because amazon accounts for “today”, but the app counts backwards starting “yesterday”. The same will occur with “this month”, which will only report data until the day before on the app. In order to compare date ranges, it is best practice to choose them manually.
 
-##Conversion window 
+##Conversion window
+
 Understanding the difference in attribution models is essential to get a grasp on why there may be discrepancies between the sales and orders data in amazon native platform and app due to the use of different conversion windows.
-Our app uses the vendor central 14-day attribution model (clicks that resulted in orders within a 14-day period of clicking), whereas amazon splits attribution models for seller central accounts in 7 days for sponsored products and 14 days for sponsored brands and display, meaning that sponsored products campaigns are attributed orders up to 7 days after the click occurred, and sponsored brands/display can be attributed orders after 14 days of clicking. 
+Our app uses the vendor central 14-day attribution model (clicks that resulted in orders within a 14-day period of clicking), whereas amazon splits attribution models for seller central accounts in 7 days for sponsored products and 14 days for sponsored brands and display, meaning that sponsored products campaigns are attributed orders up to 7 days after the click occurred, and sponsored brands/display can be attributed orders after 14 days of clicking.
+
 Additionally, until recently, API only attributed click-through orders, which means view-through orders (orders attributed to “views” on and off amazon) will not be reported in app for the time being. This is evidenced in the difference of conversions reported on display campaigns “views & clicks” attribution.
-Sales data for campaigns using the 14 day attribution model will be identical in both platforms for the same time range (example, sponsored brands). There still may be slight differences in traffic metrics (clicks, spending, etc) due to click/spend invalidation, but usually the difference is less than 0.10%. 
+
+Sales data for campaigns using the 14 day attribution model will be identical in both platforms for the same time range (example, sponsored brands). There still may be slight differences in traffic metrics (clicks, spending, etc) due to click/spend invalidation, but usually the difference is less than 0.10%.
+
 Attribution models cannot be changed in either platform for the time being.
