@@ -2,7 +2,7 @@
 
 All data reported on the app is pulled directly from the API with 99%+ accuracy on amazon reported data. Only unavailable industry-standard metrics on API (like conversion rates or costs per acquisition) are calculated in-app.
 
-Data is shown only from the moment the app gains API access, and the maximum range allowed for import is 60 days prior to the connection. Any data reported before this period should be considered partial.
+Data is shown only from the moment the app gains API access to the account, and the maximum range allowed for import is 60 days prior to establishing a connection. Any data reported before this period should be considered partial.
 
 ## Date ranges 
 
@@ -14,13 +14,13 @@ For example, "last 7 days" and "last 30 days" are different in the app and amazo
 
 Understanding the difference in attribution models is essential to get a grasp on why there may be discrepancies between the sales and orders data in amazon native platform and app due to the use of different conversion windows.
 
-Our app uses the vendor central 14-day attribution model (clicks that resulted in orders within a 14-day period of clicking), whereas amazon splits attribution models for seller central accounts in 7 days for sponsored products and 14 days for sponsored brands and display, meaning that sponsored products campaigns are attributed orders up to 7 days after the click occurred, and sponsored brands/display can be attributed orders after 14 days of clicking.
+The app uses the vendor central 14-day attribution model (clicks that resulted in orders within a 14-day period of clicking), whereas Amazon splits attribution models for seller central accounts in 7 days for sponsored products and 14 days for sponsored brands and display, meaning that sponsored products campaigns are attributed orders up to 7 days after the click occurred, and sponsored brands/display can be attributed orders after 14 days of clicking.
 
 Additionally, until recently, API only attributed click-through orders, which means view-through orders (orders attributed to "views" on and off amazon) will not be reported in app for the time being. This is evidenced in the difference of conversions reported on display campaigns "views & clicks" attribution.
 
 Sales data for campaigns using the 14 day attribution model will be identical in both platforms for the same time range (example, sponsored brands). There still may be slight differences in traffic metrics (clicks, spending, etc.) due to click/spend invalidation, but usually the difference is less than 0.10%.
 
-The following table illustrates the differences between different platforms and attribution models for the different campaign types:
+The following table illustrates the differences between multiple platforms and attribution models for the different campaign types:
 
 
   | Seller central native advertising console | Vendor central native advertising console | AMZing PPC app
@@ -33,6 +33,6 @@ Attribution models cannot be changed in either platform for the time being.
 
 ## ASIN attributed data
 
-ASIN metrics can only be attributed to product ads; there is no attribution (or product ads) for sponsored brands, as this type of campaign is associated with a landing page rather than specific ASINs. Therefore, ad data for sponsored brand campaigns will not be present on any of the ASIN or ad tabs, though total sales do account for all campaigns (plus organic data).
+ASIN metrics can only be attributed to product ads; there is no attribution (or SKU/ASIN ads) for sponsored brands, as this type of campaign is associated with a landing page rather than specific ASINs/SKUs. Therefore, ad data for sponsored brand campaigns will not be present on any of the ASIN or ad tabs, though total sales do account for all campaigns (plus organic data).
 
-It is possible to have higher sales on ads compared to totals on a specific ASIN (ad sales ratio higher than 100%), sales that originated on an ASIN can still be attributed if a different ASIN on the account (NOT COMPETITOR ACCOUNTS) converted instead of the "source ASIN". These stats can be viewed in the "same SKU"/"other SKU" metrics.
+It is possible to have higher sales on ads compared to totals on a specific ASIN (ad sales ratio higher than 100%); sales that originated on an ASIN can still be attributed if a different ASIN on the account (NOT COMPETITOR ACCOUNTS) converted instead of the "source ASIN". These stats can be viewed in the "same SKU"/"other SKU" metrics.
