@@ -35,3 +35,5 @@ Estos modelos de atribución no se pueden cambiar en ninguna plataforma por el m
 Las métricas para ASINs pueden atribuirse unicamente a anuncios de productos; no hay atribución (o anuncios de SKUs/ASINs) para Sponsored Brands, ya que este tipo de campaña esta asociado a una página de destino en lugar de ASINs/SKUs específicos. Por tanto, la data para campañas de Sponsored Brands no estará presente en ningúna de las vistas para ASIN o ads. Los totales, sin embargo, toman en cuenta todas las campañas (y data orgánica).
 
 Es posible reportar ventas mayores en ads al comparar con ventas totales en un ASIN específico ("ad sales ratio" mayor a 100%); las ventas originadas en un ASIN pueden ser atribuídas inclusive si otro ASIN en la cuenta (NO CUENTAS COMPETIDORAS) fue objeto de conversión en lugar de el "ASIN original". Estas estadísticas pueden visualizarse en las métricas para mismo SKU y otro SKU ("same SKU"/"other SKU").
+
+Siguiente: [(es) 1.2. Cola de procesamiento de datos](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(es)-1.2.-Cola-de-procesamiento-de-datos)
