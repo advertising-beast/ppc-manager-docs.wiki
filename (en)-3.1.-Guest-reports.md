@@ -8,6 +8,8 @@ New accounts reports are inaccessible via public links. All guest login URLs mus
 3. On the actions bar above the data table, click _Actions (V1)_ or _Edit (V2)_ > _Create access link_. This will trigger a dialog with the newly created URL.
 4. (Optional) Change the name of the recently created URL.
 
+Notes: On (V1) both the URL and name become inaccessible, and can only be recovered by creating a new login URL, so be sure to copy to a safe location.
+
 ## Compromised URL
 
 If the URL has been compromised in any way, repeat the steps above to create a new one.
