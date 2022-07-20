@@ -1,3 +1,5 @@
+# () Welcome, Bienvenido
+
 Welcome to the AMZingPPC app Documentation! These pages are dedicated to explaining how to make use of the app, as well as the process involved in the data transfer via the API.
 
 For english, please refer to the pages labeled "**(en)**".
