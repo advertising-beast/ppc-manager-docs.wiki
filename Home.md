@@ -1,6 +1,6 @@
 # () Welcome, Bienvenido
 
-Welcome to the AMZingPPC app Documentation! These pages are dedicated to explaining how to make use of the app, as well as the process involved in the data transfer via the API.
+Welcome to the Advertising Beast documentation! These pages are dedicated to explaining how to make use of the app, as well as the process involved in the data transfer via the API.
 
 For english, please refer to the pages labeled "**(en)**".
 
@@ -8,6 +8,6 @@ For english, please refer to the pages labeled "**(en)**".
 
 ***
 
-¡Bienvenido a la documentacion de la app de AMZingPPC! Estas páginas estan dedicadas a explicar como hacer uso del app, además del proceso involucrado en la transferencia de datos desde y hacia el API.
+¡Bienvenido a la documentación de Advertising Beast! Estas páginas estan dedicadas a explicar como hacer uso del app, además del proceso involucrado en la transferencia de datos desde y hacia el API.
 
 Para español, por favor remitir a las páginas etiquetadas "**(es)**".
