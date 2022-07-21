@@ -22,4 +22,4 @@ Designed to operate Amazon advertising campaigns on a large scale and to compris
 
 -----
 
-→ [(en) 1.1. Data considerations](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-1.1.-Data-considerations)
+[(en) 1.1. Data considerations →](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-1.1.-Data-considerations)
