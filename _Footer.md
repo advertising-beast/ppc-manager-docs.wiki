@@ -1,9 +1,7 @@
-## Quick access links
+### Quick access links
+* [App login](https://app.advertisingbeast.com)
+* [Support](https://advertisingbeast.com/support/)
 
-### Standard servers
-* [Main](https://app.advertisingbeast.com)
-* [Staging](https://staging.app.advertisingbeast.com)
-* [Demo](https://demo.app.advertisingbeast.com)
+### Contact
+* [Email](mailto:support@advertisingbeast.com)
 
-### Dedicated servers
-* [Ross Simons](https://rosssimons.app.advertisingbeast.com)
