@@ -4,6 +4,8 @@ Welcome to the AMZingPPC app Documentation! These pages are dedicated to explain
 
 For english, please refer to the pages labeled "**(en)**".
 
+[Get started →](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-1.0.-Intro)
+
 ***
 
 ¡Bienvenido a la documentacion de la app de AMZingPPC! Estas páginas estan dedicadas a explicar como hacer uso del app, además del proceso involucrado en la transferencia de datos desde y hacia el API.
