@@ -30,7 +30,7 @@ Sponsored display | 14 días | 14 días | 14 días
 
 Estos modelos de atribución no se pueden cambiar en ninguna plataforma por el momento.
 
-## Data atribuída a ASINs
+## Data atribuida a ASINs
 
 Las métricas para ASINs pueden atribuirse unicamente a anuncios de productos; no hay atribución (o anuncios de SKUs/ASINs) para Sponsored Brands, ya que este tipo de campaña esta asociado a una página de destino en lugar de ASINs/SKUs específicos. Por tanto, la data para campañas de Sponsored Brands no estará presente en ningúna de las vistas para ASIN o ads. Los totales, sin embargo, toman en cuenta todas las campañas (y data orgánica).
 
