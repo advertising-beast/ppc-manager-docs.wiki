@@ -25,4 +25,6 @@ Diversos trabajos toman capturas/reportes regularmente, solicitando data de Amaz
 
 *Tiempos expresados en PST.
 
-← [(es) 1.1. Consideraciones de la data](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(es)-1.1.-Consideraciones-de-la-data)
+------
+
+[← (es) 1.1. Consideraciones de la data](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(es)-1.1.-Consideraciones-de-la-data)
