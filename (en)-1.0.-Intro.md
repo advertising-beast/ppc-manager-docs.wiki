@@ -19,3 +19,7 @@ Designed to operate Amazon advertising campaigns on a large scale and to compris
 * In-app bulk campaign creation.
 * Rule-based automations.
 * Custom reports.
+
+-----
+
+→ [(en) 1.1. Data considerations](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-1.1.-Data-considerations)
