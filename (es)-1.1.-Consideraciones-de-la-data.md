@@ -22,7 +22,7 @@ Toda la data de las campañas que usen el modelo de atribución de 14 días ser�
 
 La siguiente tabla ilustra las diferencias entre múltiples plataformas y modelos de atribución para los distintos tipos de campañas:
 
-  | Cónsola nativa para Seller Central | Cónsola nativa para Vendor central | AMZing PPC app
+  | Cónsola nativa para Seller Central | Cónsola nativa para Vendor central | Advertising Beast
 -- | -- | -- | --
 Sponsored products | 7 días | 14 días | 14 días
 Sponsored brands | 14 días | 14 días | 14 días
