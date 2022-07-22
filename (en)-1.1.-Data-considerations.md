@@ -39,6 +39,6 @@ It is possible to have higher sales on ads compared to totals on a specific ASIN
 
 -----
 
-← [(en) 1.0. Intro](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-1.0.-Intro)
+[← (en) 1.0. Intro](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-1.0.-Intro)
 
-→ [(en) 1.2. Data processing queue](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-1.2.-Data-processing-queue)
+[(en) 1.2. Data processing queue →](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-1.2.-Data-processing-queue)
