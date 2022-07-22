@@ -15,7 +15,7 @@
 * Users
 * Accounts
 
-### 2.3. Account settings
+### 2.3. Settings
 * Workspace
 * Profiles
 * Security
