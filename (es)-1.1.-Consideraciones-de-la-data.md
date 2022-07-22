@@ -38,4 +38,5 @@ Es posible reportar ventas mayores en ads al comparar con ventas totales en un A
 
 ------
 [← (es) 1.0. Introducción ](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(es)-1.0.-Introducci%C3%B3n)
+
 [(es) 1.2. Cola de procesamiento de datos →](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(es)-1.2.-Cola-de-procesamiento-de-datos)
