@@ -11,14 +11,16 @@
 * For agencies
 * For Sellers
 
-### 2.2. Customizations
+### 2.3. Access manager
+* Users
+* Accounts
+
+### 2.3. Account settings
 * Workspace
 * Profiles
 * Security
 * Notifications
 * Access
-* Users
-* Accounts
 
 ## 3. Modules
 
