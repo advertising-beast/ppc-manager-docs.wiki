@@ -1,4 +1,4 @@
-# Sitemap
+# Index
 
 ## 1. Introduction/Introducción
 * [(en) 1.0. Intro](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-1.0.-Intro)
