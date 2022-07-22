@@ -25,5 +25,5 @@
 * 
 
 ### 3.4. Custom reports
-* [(en) 3.4.1. Guest reports](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-3.1.-Guest-reports)
+* [(en) 3.4.1. Guest reports](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-3.4.1.-Guest-reports)
 
