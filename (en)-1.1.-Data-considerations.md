@@ -23,7 +23,7 @@ Sales data for campaigns using the 14 day attribution model will be identical in
 The following table illustrates the differences between multiple platforms and attribution models for the different campaign types:
 
 
-  | Seller central native advertising console | Vendor central native advertising console | AMZing PPC app
+  | Seller central native advertising console | Vendor central native advertising console | Advertising Beast
 -- | -- | -- | --
 Sponsored products | 7 days | 14 days | 14 days
 Sponsored brands | 14 days | 14 days | 14 days
