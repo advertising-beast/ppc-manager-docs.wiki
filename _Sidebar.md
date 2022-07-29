@@ -51,9 +51,9 @@
 * Search terms
 
 ### 3.4. Reports
-* Overview
-* Standard reports
-* Custom reports
-* [(en) 3.4.1. Guest reports](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-3.4.1.-Guest-reports)
+* [(en) 3.4.1. Overview](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-3.4.1.-Overview) |
+* [(en) 3.4.2. Standard reports](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-3.4.2.-Standard-reports) | 
+* [(en) 3.4.3. Custom reports](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-3.4.3.-Custom-reports) | 
+* [(en) 3.4.4. Guest reports](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-3.4.4.-Guest-reports) | 
 
 ### 3.5. Logs
