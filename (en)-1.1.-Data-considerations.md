@@ -37,7 +37,7 @@ ASIN metrics can only be attributed to product ads; there is no attribution (or 
 
 It is possible to have higher sales on ads compared to totals on a specific ASIN (ad sales ratio higher than 100%); sales that originated on an ASIN can still be attributed if a different ASIN on the account (NOT COMPETITOR ACCOUNTS) converted instead of the "source ASIN". These stats can be viewed in the "same SKU"/"other SKU" metrics.
 
------
+***
 
 [← (en) 1.0. Intro](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-1.0.-Intro)
 
