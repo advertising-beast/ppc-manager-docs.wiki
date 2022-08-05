@@ -2,7 +2,7 @@ Custom reports exist to tailor the data that appears in data table. Unlike stand
 
 Custom reports are still under development. Release will be announced.
 
-------
+***
 
 [← (en) 3.4.2. Standard reports](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-3.4.2.-Standard-reports)
 
