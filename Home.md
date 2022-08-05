@@ -11,3 +11,5 @@ For english, please refer to the pages labeled "**(en)**".
 ¡Bienvenido a la documentación de Advertising Beast! Estas páginas estan dedicadas a explicar como hacer uso del app, además del proceso involucrado en la transferencia de datos desde y hacia el API.
 
 Para español, por favor remitir a las páginas etiquetadas "**(es)**".
+
+[Comenzar →]()
