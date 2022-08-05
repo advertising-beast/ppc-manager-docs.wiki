@@ -11,7 +11,7 @@ Designed to operate Amazon advertising campaigns on a large scale and to compris
 * Password-less report sharing.
 * Multi-user access.
 
-\*Up to 60 days prior to establishing an API connection.
+\*Up to 60 days prior to establishing the API connection.
 
 ### In-development features
 
