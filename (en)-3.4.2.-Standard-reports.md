@@ -46,8 +46,6 @@ To open a predefined report:
 
 To access standard reports as a guest use the provided [guest login URL](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-3.4.3.-Custom-reports). Model tabs will be available upon login.
 
-------
-
 \* Monthly overview is available for only one account at a time.
 
 ***
