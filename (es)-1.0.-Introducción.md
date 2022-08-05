@@ -19,6 +19,6 @@ Diseñado para operar campañas publicitarias de Amazon a gran escala y para aba
 * Automatizaciones basadas en reglas.
 * Creación de campañas en bloque dentro de la aplicación.
 
------
+***
 
 [(es) 1.1. Consideraciones de la data →](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(es)-1.1.-Consideraciones-de-la-data)
