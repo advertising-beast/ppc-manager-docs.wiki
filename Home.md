@@ -12,4 +12,4 @@ For english, please refer to the pages labeled "**(en)**".
 
 Para español, por favor remitir a las páginas etiquetadas "**(es)**".
 
-[Comenzar →]()
+[Comenzar →](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(es)-1.0.-Introducci%C3%B3n)
