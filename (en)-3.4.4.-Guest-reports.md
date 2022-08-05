@@ -14,6 +14,6 @@ Notes: On (V1) both the URL and name become inaccessible, and can only be recove
 
 If the URL has been compromised in any way, repeat the steps above to create a new one.
 
------
+***
 
 [← (en) 3.4.3. Custom reports](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-3.4.3.-Custom-reports)
