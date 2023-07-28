@@ -8,8 +8,10 @@
 ## 2. Getting started
 
 ### 2.1. Onboarding
-* For agencies
-* For Sellers
+* 2.1.1. Information for sellers
+* 2.1.2. Information for agencies
+* 2.2.3. Connecting amazon advertising accounts
+* 2.2.4. Enabling accounts for advertising
 
 ### 2.3. Access manager
 * Users
@@ -57,3 +59,9 @@
 * [(en) 3.4.4. Guest reports](https://github.com/amzing-ppc/ppc-manager-docs/wiki/(en)-3.4.4.-Guest-reports) | 
 
 ### 3.5. Logs
+
+## 4. Cancelling services
+
+* Removing accounts
+* Cancelling subscription
+* Disconnecting amazon advertising accounts
