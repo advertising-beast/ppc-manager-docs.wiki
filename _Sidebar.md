@@ -62,6 +62,6 @@
 
 ## 4. Cancelling services
 
-* Removing accounts
-* Cancelling subscription
+* [(en) 4.1.1. Disabling accounts from advertising](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-4.1.1.-Disabling-accounts-from-advertising) | [(es) 4.1.1. Deshabilitar cuentas con status "advertising"](https://github.com/advertising-beast/ppc-manager-docs/wiki/(es)-4.1.1.-Deshabilitar-cuentas-con-status-%22advertising%22)
 * Disconnecting amazon advertising accounts
+* Terminating subscription
