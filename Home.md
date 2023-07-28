@@ -21,6 +21,8 @@ Thank you for your understanding and cooperation during this phase. Together, we
 
 Para español, por favor consulta las páginas etiquetadas con "**(es)**".
 
+**IMPORTANTE: Durante la fase beta, la aplicación estará disponible únicamente en inglés, pero trabajaremos para incluir otros idiomas en el futuro.**
+
 Agradecemos que hayas elegido nuestra aplicación y que seas parte de nuestra fase de pruebas beta. Nos emociona tenerte a bordo y agradecemos tu apoyo para dar forma al futuro de nuestro producto. A medida que continuamos mejorando y perfeccionando la aplicación, queremos señalar que la documentación proporcionada es un trabajo en progreso.
 
 Dado que la aplicación se encuentra actualmente en fase beta, es posible que algunas características y cambios no estén completamente documentados en esta etapa. Pedimos disculpas por cualquier inconveniente que esto pueda causar. Ten la seguridad de que nuestro equipo está trabajando activamente en actualizar la documentación para garantizar claridad y exhaustividad.
