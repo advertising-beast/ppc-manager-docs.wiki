@@ -4,7 +4,7 @@ Self serving billing has not yet been incorporated into the system. Please reach
 
 ## For partner agencies advertising clients
 
-If you have acquired a service with one of our partner agencies that includes this app as part of your advertising package, please reach out to your account manager directly.
+If you have acquired a service with one of our partner agencies that includes this app as part of your advertising package, please reach out to your account manager or representative directly.
 
 ## Optional feedback
 
