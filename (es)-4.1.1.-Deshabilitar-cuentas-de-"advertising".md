@@ -20,4 +20,4 @@ _Nota: Esta es una función beta que quedará obsoleta una vez que se complete e
 
 ***
 
-[(en) 4.1.2. Desconectar cuentas de amazon advertising →]()
+[(en) 4.1.2. Desconectar cuentas de "amazon advertising" →]()
