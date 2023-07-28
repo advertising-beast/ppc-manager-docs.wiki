@@ -16,6 +16,8 @@ Las cuentas habilitadas correctamente mostrarán el estado "true" en la columna 
 
 ![imagen](https://github.com/advertising-beast/ppc-manager-docs/assets/51835168/fd6c4280-3c9e-4689-a5c9-b01b10adcef8)
 
+_Nota: Esta es una característica beta que quedará obsoleta una vez que se complete el sistema de gestión de cuentas._
+
 ***
 
 [← (en) 2.1.3. Conectar cuentas de "amazon advertising"](https://github.com/advertising-beast/ppc-manager-docs/wiki/(es)-2.1.3.-Conectar-cuentas-de-%22amazon-advertising%22)
