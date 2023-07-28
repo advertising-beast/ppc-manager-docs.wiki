@@ -2,7 +2,7 @@ If you no longer wish to index the data for a specific account, follow the steps
 
 - Visit the "accounts" page in the manager.
 
-- Select the account(s) to be enabled for advertising.
+- Select the account(s) to be disabled from advertising.
 
 - In the actions bar, select the option "update custom fields" in the "actions/edit" button.
 
