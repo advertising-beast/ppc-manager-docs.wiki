@@ -19,8 +19,6 @@ In order to start receiving data, the app will require an API connection through
 
 Once a successful connection has been established the app database will start populating with advertising profiles data associated with the recently connected account.
 
-[login with Amazon](https://app.amzingppc.com/lwa)
-
 ***
 
 [(en) 2.1.4. Enabling accounts for advertising →](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-2.1.4.-Enabling-accounts-for-advertising)
