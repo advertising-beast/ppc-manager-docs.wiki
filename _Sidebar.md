@@ -64,4 +64,4 @@
 
 * [(en) 4.1.1. Disabling accounts from advertising](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-4.1.1.-Disabling-accounts-from-advertising) | [(es) 4.1.1. Deshabilitar cuentas de "advertising"](https://github.com/advertising-beast/ppc-manager-docs/wiki/(es)-4.1.1.-Deshabilitar-cuentas-de-%22advertising%22) |
 * [(en) 4.1.2. Disconnecting amazon advertising accounts](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-4.1.2.-Disconnecting-amazon-advertising-accounts) | [(en) 4.1.2. Desconectar cuentas de "amazon advertising"](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-4.1.2.-Desconectar-cuentas-de-%22amazon-advertising%22)
-* [(en) 4.1.3. Terminating app subscription](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-4.1.3.-Terminating-app-subscription)
+* [(en) 4.1.3. Terminating app subscription](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-4.1.3.-Terminating-app-subscription) | [(es) 4.1.3. Terminar suscripciones](https://github.com/advertising-beast/ppc-manager-docs/wiki/(es)-4.1.3.-Terminar-suscripciones)
