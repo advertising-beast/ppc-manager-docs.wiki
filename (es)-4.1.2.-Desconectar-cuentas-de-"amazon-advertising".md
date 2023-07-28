@@ -24,4 +24,4 @@ Tus datos existentes se conservarán por un período de tiempo no mayor a 60 dí
 
 [← (es) 4.1.1. Deshabilitar cuentas de "advertising"](https://github.com/advertising-beast/ppc-manager-docs/wiki/(es)-4.1.1.-Deshabilitar-cuentas-de-%22advertising%22)
 
-[(en) 4.1.3. Terminar suscripciones →](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-4.1.3.-Terminar-suscripciones)
+[(es) 4.1.3. Terminar suscripciones →](https://github.com/advertising-beast/ppc-manager-docs/wiki/(es)-4.1.3.-Terminar-suscripciones)
