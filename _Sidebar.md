@@ -11,7 +11,7 @@
 * 2.1.1. Information for sellers
 * 2.1.2. Information for agencies
 * [(en) 2.2.3. Connecting amazon advertising accounts](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-2.1.3.-Connecting-amazon-advertising-accounts) | [(es) 2.2.3. Conectar cuentas de "amazon advertising"](https://github.com/advertising-beast/ppc-manager-docs/wiki/(es)-2.1.3.-Conectar-cuentas-de-%22amazon-advertising%22)
-* [(en) 2.2.4. Enabling accounts for advertising](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-2.1.4.-Enabling-accounts-for-advertising) | 
+* [(en) 2.2.4. Enabling accounts for advertising](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-2.1.4.-Enabling-accounts-for-advertising) | [(es) 2.1.4. Habilitar cuentas para "advertising"](https://github.com/advertising-beast/ppc-manager-docs/wiki/(es)-2.1.4.-Habilitar-cuentas-para-%22advertising%22)
 
 ### 2.3. Access manager
 * Users
