@@ -9,7 +9,7 @@ Para comenzar a recibir datos, la aplicación requerirá una conexión a través
 
 ![imagen](https://github.com/advertising-beast/ppc-manager-docs/assets/51835168/035831db-1601-4d1a-8a63-a8ef69a33d3b)
 
-- Inicie sesión en su cuenta de Amazon utilizando los credenciales de su cuenta de _amazon advertising_ principal. _Nota: los usuarios del "advertising manager" no tienen la capacidad de otorgar acceso a la API._
+- Inicie sesión en su cuenta de Amazon utilizando los credenciales de su cuenta de "amazon advertising" principal. _Nota: los usuarios del "advertising manager" no tienen la capacidad de otorgar acceso a la API._
 
 ![imagen](https://github.com/advertising-beast/ppc-manager-docs/assets/51835168/5b33b8b4-5479-411f-8a7b-9da2f38334ce)
 
