@@ -12,7 +12,7 @@ Si bien la conexión a la API permite que la población de datos ocurra en las b
 
 ![imagen](https://github.com/advertising-beast/ppc-manager-docs/assets/51835168/46d54469-8189-4a71-b6a5-d2436a0f8db8)
 
-Las cuentas habilitadas correctamente mostrarán el estado "true" en la columna de "advertising".
+Las cuentas habilitadas correctamente mostrarán el estado "true" en la columna de "advertising". Para verificar el cambio de estado, recarga la página de "accounts".
 
 ![imagen](https://github.com/advertising-beast/ppc-manager-docs/assets/51835168/fd6c4280-3c9e-4689-a5c9-b01b10adcef8)
 
