@@ -12,7 +12,7 @@ While the API connection allows data population in the app databases, in order t
 
 ![image](https://github.com/advertising-beast/ppc-manager-docs/assets/51835168/46d54469-8189-4a71-b6a5-d2436a0f8db8)
 
-Successfully enabled accounts will display the "true" status under the advertising column.
+Successfully enabled accounts will display the "true" status under the advertising column. To verify the status change, reload the accounts page.
 
 ![image](https://github.com/advertising-beast/ppc-manager-docs/assets/51835168/fd6c4280-3c9e-4689-a5c9-b01b10adcef8)
 
