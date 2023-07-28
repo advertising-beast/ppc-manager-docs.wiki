@@ -23,4 +23,4 @@ Once a successful connection has been established the app database will start po
 
 ***
 
-[(en) 2.1.4. Enabling accounts for advertising →]()
+[(en) 2.1.4. Enabling accounts for advertising →](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-2.1.4.-Enabling-accounts-for-advertising)
