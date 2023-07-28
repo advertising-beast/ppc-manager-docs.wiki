@@ -23,4 +23,4 @@ Once a successful connection has been established the app database will start po
 
 ***
 
-[(en) 2.1.2. Enabling advertising accounts →]()
+[(en) 2.1.4. Enabling accounts for advertising →]()
