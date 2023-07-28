@@ -10,7 +10,7 @@
 ### 2.1. Onboarding
 * 2.1.1. Information for sellers
 * 2.1.2. Information for agencies
-* 2.2.3. Connecting amazon advertising accounts
+* [(en) 2.2.3. Connecting amazon advertising accounts](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-2.1.3.-Connecting-amazon-advertising-accounts) | 
 * 2.2.4. Enabling accounts for advertising
 
 ### 2.3. Access manager
