@@ -8,7 +8,7 @@ We thank you for choosing our app and being a part of our beta testing phase. We
 
 Given that the app is currently in beta, some features and changes might not be thoroughly documented at this stage. We apologize for any inconvenience this may cause. Rest assured, our team is actively working on updating the documentation to ensure clarity and completeness.
 
-Your feedback is crucial in helping us identify areas that require better documentation. If you encounter any uncertainties or have suggestions, please don't hesitate to reach out to us at support@advertisingbeast.com. We value your insights and are committed to providing comprehensive and user-friendly documentation as we progress towards the full release.
+Your feedback is crucial in helping us identify areas that require better documentation. If you have doubts pertaining the documentation or would like to contribute with a suggestion, please don't hesitate to reach out to us at support@advertisingbeast.com. We value your insights and are committed to providing comprehensive and user-friendly documentation as we progress towards the full release.
 
 Thank you for your understanding and cooperation during this phase. Together, we can create an app that meets and exceeds your expectations.
 
@@ -27,7 +27,7 @@ Agradecemos que hayas elegido nuestra aplicación y que seas parte de nuestra fa
 
 Dado que la aplicación se encuentra actualmente en fase beta, es posible que algunas características y cambios no estén completamente documentados en esta etapa. Pedimos disculpas por cualquier inconveniente que esto pueda causar. Ten la seguridad de que nuestro equipo está trabajando activamente en actualizar la documentación para garantizar claridad y exhaustividad.
 
-Tu feedback es crucial para ayudarnos a identificar áreas que requieren una mejor documentación. Si encuentras alguna incertidumbre o tienes sugerencias, no dudes en contactarnos a través de [support@advertisingbeast.com](mailto:support@advertisingbeast.com). Valoramos tus ideas y estamos comprometidos a proporcionar una documentación completa y fácil de usar a medida que avanzamos hacia el lanzamiento completo.
+Tu feedback es crucial para ayudarnos a identificar áreas que requieren una mejor documentación. Si tienes dudas con respecto a la documentación existente o quieres aportar alguna sugerencia, no dudes en contactarnos a través de [support@advertisingbeast.com](mailto:support@advertisingbeast.com). Valoramos tus ideas y estamos comprometidos a proporcionar una documentación completa y fácil de usar a medida que avanzamos hacia el lanzamiento completo.
 
 Gracias por tu comprensión y cooperación durante esta fase. Juntos, podemos crear una aplicación que cumpla y supere tus expectativas.
 
