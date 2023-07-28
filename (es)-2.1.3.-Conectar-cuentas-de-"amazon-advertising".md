@@ -21,4 +21,4 @@ Una vez que se haya establecido una conexión exitosa, la base de datos de la ap
 
 ***
 
-[(es) 2.1.4. Habilitar cuentas para "advertising" →]()
+[(es) 2.1.4. Habilitar cuentas para "advertising" →](https://github.com/advertising-beast/ppc-manager-docs/wiki/(es)-2.1.4.-Habilitar-cuentas-para-%22advertising%22)
