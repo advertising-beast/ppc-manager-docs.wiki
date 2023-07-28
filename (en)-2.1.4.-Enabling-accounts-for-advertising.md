@@ -16,7 +16,7 @@ Successfully enabled accounts will display the "true" status under the advertisi
 
 ![image](https://github.com/advertising-beast/ppc-manager-docs/assets/51835168/fd6c4280-3c9e-4689-a5c9-b01b10adcef8)
 
-_Note: This is a beta feature which will be deprecated once the account management system is completed.
+_Note: This is a beta feature which will be deprecated once the account management system is completed._
 
 ***
 
