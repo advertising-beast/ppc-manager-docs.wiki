@@ -15,3 +15,7 @@ While the API connection allows data population in the app databases, in order t
 Successfully enabled accounts will display the "true" status under the advertising column.
 
 ![image](https://github.com/advertising-beast/ppc-manager-docs/assets/51835168/fd6c4280-3c9e-4689-a5c9-b01b10adcef8)
+
+***
+
+[← (en) 2.1.3. Connecting amazon advertising accounts](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-2.1.3.-Connecting-amazon-advertising-accounts)
