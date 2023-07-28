@@ -20,4 +20,6 @@ Once again, we apologize for any inconvenience caused, and we genuinely apprecia
 
 If you have any feedback or questions, please don't hesitate to reach out to us at support@advertisingbeast.com.
 
-Thank you for your time and understanding.
+***
+
+[← (en) 4.1.2. Disconnecting amazon advertising accounts](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-4.1.2.-Disconnecting-amazon-advertising-accounts)
