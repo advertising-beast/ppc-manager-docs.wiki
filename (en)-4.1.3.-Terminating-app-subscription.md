@@ -1,12 +1,12 @@
-# For app users
+## For app users
 
 Self serving billing has not yet been incorporated into the system. Please reach out to billing@advertisingbeast.com to request a subscription cancellation. We will process your request as soon as possible.
 
-# For partner agencies advertising clients
+## For partner agencies advertising clients
 
 If you have acquired a service with one of our partner agencies that includes this app as part of your advertising package, please reach out to your account manager directly.
 
-# Optional feedback
+## Optional feedback
 
 We'd like to offer our sincere apologies for any inconvenience caused by our app not meeting your expectations and for the necessity of your cancellation. We understand that choosing and using software in beta can be a delicate process, and we deeply regret that our app did not align with your needs.
 
