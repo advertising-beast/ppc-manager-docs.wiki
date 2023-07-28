@@ -20,4 +20,4 @@ _Note: This is a beta feature which will be deprecated once the account manageme
 
 ***
 
-[(en) 4.1.2. Disconnecting amazon advertising accounts →]()
+[(en) 4.1.2. Disconnecting amazon advertising accounts →](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-4.1.2.-Disconnecting-amazon-advertising-accounts)
