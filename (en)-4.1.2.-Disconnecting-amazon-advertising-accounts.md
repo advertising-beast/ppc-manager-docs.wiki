@@ -25,4 +25,3 @@ Your existing data will be preserved for a period of time no longer than 60 days
 [← (en) 4.1.1. Disabling accounts from advertising](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-4.1.1.-Disabling-accounts-from-advertising)
 
 [(en) 4.1.3. Terminating subscriptions →](https://github.com/advertising-beast/ppc-manager-docs/wiki/(en)-4.1.3.-Terminating-app-subscription)
-
