@@ -39,10 +39,16 @@ Es posible reportar ventas mayores en ads al comparar con ventas totales en un A
 ## Versiones de API
 
 ### Amazon Ads API
+
+* Profiles/Portfolios v2.
 * Sponsored products v3.
+* Sponsored products reporting v3.
 * Sponsored brands campaigns/adgroups/ads v4.
+* Sponsored brands reporting v2.
 * Sponsored brands targeting/negative v3.2.
 * Sponsored display v3.
+* Sponsored display reporting v2.
+* Amazon attribution v3.
 
 ***
 
