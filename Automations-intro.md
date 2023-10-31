@@ -12,3 +12,13 @@ Before starting to work in automations, make sure:
 
 Recommendations:
 
+
+Version known bugs
+* visual bug where bid selector does not display the bidding operation option.
+* missing fields trigger success status with no errors, but the rule is not saved.
+* missing last execution date/time in overview.
+* deleted rules cannot be recovered.
+
+Future enhancements
+* Filtering with conditions.
+* Executing actions via overview.
