@@ -18,6 +18,7 @@ Version known bugs
 * missing fields trigger success status with no errors, but the rule is not saved.
 * missing last execution date/time in overview.
 * deleted rules cannot be recovered.
+* saving operations trigger blank state on rules pages, depending on the amount of rules blank page may give the appearance of "disappearing rules".
 
 Future enhancements
 * Filtering with conditions.
