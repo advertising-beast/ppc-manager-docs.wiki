@@ -10,6 +10,7 @@ Before starting to work in automations, make sure:
 * all records not meant to be updated via automations are locked during execution times.
 
 
+
 Recommendations:
 
 
@@ -19,6 +20,7 @@ Version known bugs
 * missing last execution date/time in overview.
 * deleted rules cannot be recovered.
 * saving operations trigger blank state on rules pages, depending on the amount of rules blank page may give the appearance of "disappearing rules".
+* run now button does not trigger any loaders, giving the appearance that the system is "stuck".
 
 Future enhancements
 * Filtering with conditions.
