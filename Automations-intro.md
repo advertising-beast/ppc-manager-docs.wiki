@@ -17,8 +17,10 @@ Recommendations:
 Version known bugs
 * CRITICAL: last execution date/time displays date of attempt, regardless of whether the rule was executed or not.
 * CRITICAL: date scheduler fails to schedule for next immediate date.
+* CRITICAL: rule that did not run does not update to the next run date.
 * visual bug where bid selector does not display the bidding operation option.
 * missing fields trigger success status with no errors, but the rule is not saved.
+* 
 
 * deleted rules cannot be recovered.
 * saving operations trigger blank state on rules pages, depending on the amount of rules blank page may give the appearance of "disappearing rules".
